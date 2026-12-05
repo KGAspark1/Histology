@@ -166,7 +166,7 @@ function cardHTML(c, i){
     <div class="top"><span class="fig">${esc(c.label)}</span><span class="kind">${c.kind==='slide'?'Slide':'Diagram'}</span></div>
     <div class="imgwrap">
       <button class="imgbtn" data-a="toggle" aria-expanded="${open}" aria-label="Show slide information for ${esc(c.label)}">
-        <img src="img/${String(c.id).padStart(2,'0')}.jpg" width="${c.w}" height="${c.h}" loading="lazy" alt="Histology image ${esc(c.label)}">
+        <img src="${String(c.id).padStart(2,'0')}.jpg" width="${c.w}" height="${c.h}" loading="lazy" alt="Histology image ${esc(c.label)}">
         <span class="reveal">Tap to ${open?'hide':'show'} info</span>
       </button>
       <button class="zoom" data-a="zoom" aria-label="Enlarge image">⤢</button>
